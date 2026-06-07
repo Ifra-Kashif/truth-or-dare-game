@@ -297,6 +297,24 @@ html, body, [data-testid="stAppViewContainer"] {
     color: var(--plum-light);
     letter-spacing: 0.3px;
 }
+
+/* Hide the top right Streamlit header elements (Fork, GitHub icon, etc.) */
+header[data-testid="stHeader"] {
+    display: none !important;
+}
+
+/* Hide the deployment status/footer decoration wrapper at the bottom right */
+div[data-testid="stConnectionStatus"], 
+.stDeployButton, 
+[data-testid="stStatusWidget"] {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Ensure no sneaky floating action elements appear on mobile viewports */
+footer {
+    display: none !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
